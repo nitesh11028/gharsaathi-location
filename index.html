@@ -61,7 +61,7 @@ function setStatus(message,type){
 function validReturnOrigin(value){
   try{
     const u=new URL(value);
-    return u.protocol==="https://" &&
+    return u.protocol==="https:" &&
       (u.hostname==="google.com" ||
        u.hostname.endsWith(".google.com") ||
        u.hostname==="googleusercontent.com" ||
